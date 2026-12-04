@@ -1,26 +1,11 @@
-import { useState } from 'react'
-import './App.css'
+import Navbar from './components/layouts/Navbar'
 
 function App() {
-  
-
-  return
-    (<div className="div">
-      
-      <section id="center">
-        
-          
-      </section>
-
-
-      <section id="next-steps">
-       
-      </section>
-
-    </div>
+  return (
+    <>
+      <Navbar />
+    </>
   )
-      
-  
 }
 
 export default App
